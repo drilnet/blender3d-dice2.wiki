@@ -69,6 +69,6 @@
 
 Украина. (**C**) Демидов С.В.
 
-[Скачать архив zip](https://github.com/drilnet/blender3d-dice2/archive/blender3d-dice2.zip)
+[Скачать архив zip](https://github.com/drilnet/blender3d-dice2/archive/archive.zip)
 <br>
-[Скачать архив tar.gz](https://github.com/drilnet/blender3d-dice2/archive/blender3d-dice2.tar.gz)
+[Скачать архив tar.gz](https://github.com/drilnet/blender3d-dice2/archive/archive.tar.gz)
