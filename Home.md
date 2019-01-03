@@ -12,8 +12,6 @@
 <br>
 [https://www.7-zip.org/](https://www.7-zip.org/download.html)
 
-[Архив здесь!](https://github.com/drilnet/hobby/tree/blender3d-dice)
-
     Каталог:
        ---
        | 100 frames animation - файлы png (100 кадров).
