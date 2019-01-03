@@ -70,4 +70,3 @@
 ![](https://github.com/drilnet/blender3d-dice2/blob/master/Preview_1.gif)
 
 Украина. (**C**) Демидов С.В.
-<br>Дополнительную информацию см. в архиве в файле **Readme**.
