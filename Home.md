@@ -68,7 +68,3 @@
 ![](https://github.com/drilnet/blender3d-dice2/blob/master/Preview_1.gif)
 
 Украина. (**C**) Демидов С.В.
-
-[Скачать репозиторий (zip)](https://github.com/drilnet/blender3d-dice2/archive/archive.zip)
-<br>
-[Скачать репозиторий (tar.gz)](https://github.com/drilnet/blender3d-dice2/archive/archive.tar.gz)
